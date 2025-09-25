@@ -1,0 +1,16 @@
+{
+  "columns":[
+    "Name",
+    "Color",
+    "Country",
+    "Petal_length"
+  ],
+  "data":[
+    [
+      "yadela",
+      "Blue, Purple, Pink",
+      "USA",
+      10.5
+    ]
+  ]
+}

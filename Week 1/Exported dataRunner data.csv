@@ -1,0 +1,6 @@
+Name,value,Type
+first_name,Usain,str
+last_name,Bolt,str
+full name,Usain Bolt,str
+Still an atheleste?,False,bool
+olympic won,"['2008', '2012', '2016']",list
